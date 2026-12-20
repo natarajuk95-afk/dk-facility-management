@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import logo from '../assets/logo.jpg';
+import logo from '../assets/logo-new.png';
 import { navLinks } from '../data/siteData';
 
 export default function Header() {

@@ -1,9 +1,9 @@
 // Edit your business details here. Everything on the site reads from this file.
 export const contact = {
-  phoneDisplay: '+91 99004 77004',
-  phoneLink: 'tel:+919900477044',
-  email: 'info@dkfacilities.com',
-  whatsapp: 'https://wa.me/919876543210',
+  phoneDisplay: '+91 99456 16164',
+  phoneLink: 'tel:+919945616164',
+  email: 'dkfms.official@gmail.com',
+  whatsapp: 'https://wa.me/919945616164',
 };
 
 export const navLinks = [
