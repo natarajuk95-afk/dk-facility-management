@@ -23,14 +23,19 @@ export default function Hero() {
       <div className="ht" ref={textRef}>
         <h1>
           <span>
-            <em>DK Facility Management</em>
+            <em>DK Facility Management Pvt.Ltd.</em>
           </span>
           <span>Your Trusted Partner for a Better Tomorrow</span>
         </h1>
         <p>
-          Delivering comprehensive facility management services with professionalism,
-          reliability and excellence.
+          Complete facility management under one roof: housekeeping, electrical, plumbing,
+          STP/WTP, pest control and more.
         </p>
+        <ul className="chips">
+          <li className=''>✔ Trained Staff</li>
+          <li>✔ 24/7 Support</li>
+          <li>✔ Cost-Effective</li>
+        </ul>
         <a className="btn" href="#services">
           Our Services →
         </a>
